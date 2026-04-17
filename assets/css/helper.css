@@ -1,0 +1,50 @@
+.mt-5{
+    margin-top: 5px;
+}
+.mb-55{
+    margin-bottom: 55px;
+}
+
+.px-25{
+    padding: 0 25px;
+}
+
+
+.text-center{
+    text-align: center;
+}
+
+[class ^= 'col-']{
+    float: left;
+    padding: 0 15px;
+}
+.col-1{
+     width: calc(100% * 1/12);
+}
+
+.col-3{
+     width: calc(100% * 3/12);
+}
+
+.col-4{
+    width: calc(100% * 4/12);
+}
+.col-5{
+     width: calc(100% * 5/12);
+}
+
+.col-9{
+     width: calc(100% * 9/12);
+}
+
+.col-10{
+     width: calc(100% * 10/12);
+}
+
+.col-offset-2{
+    margin-left: calc(100% * 2/12);
+}
+
+.col-offset-1{
+    margin-left: calc(100% * 1/12);
+}
